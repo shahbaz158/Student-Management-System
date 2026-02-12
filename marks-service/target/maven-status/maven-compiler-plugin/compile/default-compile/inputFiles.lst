@@ -1,0 +1,15 @@
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\entity\MarksEntity.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\repo\MarksRepo.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\config\AppConfig.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\controller\MarksController.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\dto\StudentDTO.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\dto\SubjectsDTO.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\config\EmbeddedRedisConfig.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\entity\SubjectsEntity.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\dto\MarksDTO.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\dto\MarksRequestDTO.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\service\MarksService.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\common\Urlconstant.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\config\RedisConfig.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\MarksServiceApplication.java
+C:\Users\vijaybabu.jeyakodi\IdeaProjects\StudentManagementSystem\marks-service\src\main\java\com\hcl\poc\sms\marks\serviceIMPL\MarksServiceIMPL.java

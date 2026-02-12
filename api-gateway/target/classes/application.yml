@@ -1,0 +1,38 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: api-gateway
+eureka:
+  instance:
+    hostname: localhost
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+jwt:
+  algorithm:
+    key: sbcdtyfeqsx-snqedcsqe-sdcssewcgsfg
+  issuer: shahbaz
+spring.cloud.gateway.routes:
+  - id: auth-service
+    uri: lb://AUTH-SERVICE
+    predicates:
+      - Path=/api/auth/**
+  - id: student-service
+    uri: lb://STUDENT-SERVICE
+    predicates:
+      - Path=/api/students/**
+  - id: marks-service
+    uri: lb://MARKS-SERVICE
+    predicates:
+     - Path=/api/marks/**
+  - id: report-service
+    uri: lb://REPORT-SERVICE
+    predicates:
+     - Path=/api/reports/**
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+

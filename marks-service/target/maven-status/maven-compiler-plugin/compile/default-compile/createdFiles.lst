@@ -1,0 +1,16 @@
+com\hcl\poc\sms\marks\dto\SubjectsDTO.class
+com\hcl\poc\sms\marks\dto\StudentDTO.class
+com\hcl\poc\sms\marks\dto\MarksDTO.class
+com\hcl\poc\sms\marks\serviceIMPL\MarksServiceIMPL.class
+com\hcl\poc\sms\marks\MarksServiceApplication.class
+com\hcl\poc\sms\marks\config\EmbeddedRedisConfig.class
+com\hcl\poc\sms\marks\controller\MarksController.class
+com\hcl\poc\sms\marks\config\AppConfig.class
+com\hcl\poc\sms\marks\entity\MarksEntity.class
+com\hcl\poc\sms\marks\entity\SubjectsEntity.class
+com\hcl\poc\sms\marks\common\Urlconstant.class
+com\hcl\poc\sms\marks\config\RedisConfig.class
+com\hcl\poc\sms\marks\service\MarksService.class
+com\hcl\poc\sms\marks\dto\MarksRequestDTO.class
+com\hcl\poc\sms\marks\serviceIMPL\MarksServiceIMPL$1.class
+com\hcl\poc\sms\marks\repo\MarksRepo.class
